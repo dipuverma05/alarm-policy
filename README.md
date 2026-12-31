@@ -4,7 +4,7 @@
 **App Name:** Alarm  
 **Package Name:** `com.alarm.bratto`  
 **Developer:** Bratto  
-**Contact Email:** `[YOUR_EMAIL@example.com]`
+**Contact Email:** `diputheengineer@gmail.com`
 
 ---
 
@@ -54,4 +54,4 @@ We may update this Privacy Policy from time to time. Any changes will be reflect
 
 ## 7. Contact Us
 If you have any questions about this Privacy Policy, please contact us at:  
-**Email:** `[YOUR_EMAIL@example.com]`
+**Email:** `diputheengineer@gmail.com`
